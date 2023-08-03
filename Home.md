@@ -19,4 +19,14 @@ Currently found in gst-plugins-bad for GStreamer plug-ins, this resource takes a
 This GStreamer plug-in is based on a low-level VAAPI interface. It takes advantage of the industry-standard VAAPI to run hardware acceleration for video decode, encode, and post-processing on GPUs through Libva.
 
 [Git Repository](https://gitlab.freedesktop.org/gstreamer/gstreamer-vaapi.git)
+
+Gstreamer-VA/VAAPI/MSDK reference link
+    *[Gstreamer official website](https://gitlab.freedesktop.org/gstreamer)
+    *GStreamer Issue Tracking
+       GStreamer-VAAPI issue are tracking [here](https://gitlab.freedesktop.org/gstreamer/gstreamer-vaapi/issues)
+       GStreamer-MSDK relative Issues are monitored and listed [here](https://gitlab.freedesktop.org/gstreamer/gst-plugins-bad/issues?scope=all&utf8=%E2%9C%93&state=opened&search=msdk)
+    *[GStreamer official document](https://gitlab.freedesktop.org/gstreamer/gst-docs/)
+       [GStreamer-VAAPI wiki](https://gitlab.freedesktop.org/gstreamer/gstreamer-vaapi)
+       [GStreamer-MSDK wiki](https://gitlab.freedesktop.org/gstreamer/gst-plugins-bad/)
+
 Distributed License: LGPLv2.1
