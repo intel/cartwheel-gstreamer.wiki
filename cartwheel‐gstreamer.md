@@ -9,6 +9,7 @@ Figure 1. Intel GPU video acceleration
 [Intel® Media SDK for GStreamer](https://gstreamer.freedesktop.org/data/doc/gstreamer/head/gst-plugins-bad/html/)
 
 Currently found in gst-plugins-bad for GStreamer plug-ins, this resource takes advantage of the Intel® Media SDK to run hardware acceleration for video decode and encode, and post-processing on Intel GPUs.
+
 [Intel Media SDK Repository on GitHub*](https://github.com/Intel-Media-SDK/MediaSDK)
 
 [VAAPI for GStreamer](https://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer-vaapi-plugins/html/)
