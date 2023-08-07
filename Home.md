@@ -14,6 +14,7 @@ Currently found in gst-plugins-bad for GStreamer plug-ins, this resource takes a
 Intel VPL Repository on GitHub
 * [Intel® oneAPI Video Processing Library (oneVPL)](https://github.com/oneapi-src/oneVPL)
 * [Intel® oneVPL GPU Runtime](https://github.com/oneapi-src/oneVPL-intel-gpu)
+
 Intel Media SDK Repository on GitHub
 * [Intel Media SDK Repository on GitHub*](https://github.com/Intel-Media-SDK/MediaSDK)
 
