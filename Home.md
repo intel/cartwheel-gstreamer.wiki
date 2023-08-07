@@ -10,13 +10,14 @@ Figure 1. Intel GPU video acceleration
 
 Currently found in gst-plugins-bad for GStreamer plug-ins, this resource takes advantage of the Intel® Media SDK to run hardware acceleration for video decode and encode, and post-processing on Intel GPUs.
 
+Intel VPL Repository on GitHub
+* [Intel® oneAPI Video Processing Library (oneVPL)](https://github.com/oneapi-src/oneVPL)
+* [Intel® oneVPL GPU Runtime](https://github.com/oneapi-src/oneVPL-intel-gpu)
 * [Intel Media SDK Repository on GitHub*](https://github.com/Intel-Media-SDK/MediaSDK)
 
 [**VAAPI for GStreamer**](https://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer-vaapi-plugins/html/)
 
-This GStreamer plug-in is based on a low-level VAAPI interface. It takes advantage of the industry-standard VAAPI to run hardware acceleration for video decode, encode, and post-processing on GPUs through Libva.
-
-[Git Repository](https://gitlab.freedesktop.org/gstreamer/gstreamer-vaapi.git)
+This GStreamer plug-in is based on a low-level VAAPI interface. It takes advantage of the industry-standard VAAPI to run hardware acceleration for video decode, encode, and post-processing on GPUs through Libva. [Git Repository](https://gitlab.freedesktop.org/gstreamer/gstreamer-vaapi.git)
 
 **Gstreamer-VA/VAAPI/MSDK reference link**
 [Gstreamer official website](https://gitlab.freedesktop.org/gstreamer)
@@ -29,6 +30,13 @@ GStreamer Issue Tracking
 
 **Distributed License**
 LGPLv2.1
+
+how to build cartwheel gstreamer
+[git clone and apply patch](https://github.com/intel/cartwheel-gstreamer/blob/main/README.cartwheel)
+Gstreamer build configure: 
+`#meson -Dprefix=$ROOT_INSTALL_DIR -Dlibdir=$ROOT_INSTALL_DIR/lib -Dbase=enabled -Dgood=enabled -Dugly=enabled -Dbad=enabled -Dvaapi=enabled -Dgst-plugins-bad:va=enabled -Dgst-plugins-bad:msdk=enabled build`
+`#ninja -C build`
+`#ninja -C build install`
 
 **history release**
 [Link](https://github.com/intel/cartwheel-gstreamer/wiki/history-release)
