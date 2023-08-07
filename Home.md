@@ -38,13 +38,7 @@ This GStreamer plug-in is based on a low-level VAAPI interface. It takes advanta
 LGPLv2.1
 
 
-how to build cartwheel gstreamer
-[git clone and apply patch](https://github.com/intel/cartwheel-gstreamer/blob/main/README.cartwheel)
-Gstreamer build configure: 
-`#meson -Dprefix=$ROOT_INSTALL_DIR -Dlibdir=$ROOT_INSTALL_DIR/lib -Dbase=enabled -Dgood=enabled -Dugly=enabled -Dbad=enabled -Dvaapi=enabled -Dgst-plugins-bad:va=enabled -Dgst-plugins-bad:msdk=enabled build`
-`#ninja -C build`
-`#ninja -C build install`
-
+**[how to build cartwheel gstreamer](https://github.com/intel/cartwheel-gstreamer/wiki/how-to-build)**
 
 **history release**
 [Link](https://github.com/intel/cartwheel-gstreamer/wiki/history-release)
