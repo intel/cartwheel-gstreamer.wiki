@@ -3,9 +3,10 @@ Welcome to the cartwheel-gstreamer wiki!
 [**GStreamer**](https://gstreamer.freedesktop.org/)
 
 Link various media-processing systems to complete complex workflows with this pipeline-based multimedia framework. This popular open source framework is a collection of libraries and tools to process multimedia content: audio, video, subtitles, and related metadata.
-![image](https://github.com/intel/cartwheel-gstreamer/assets/7791504/a068ac55-eab8-4da4-a407-1f1e0afd32df)
-Figure 1. Intel GPU video acceleration
-
+<img width="1138" alt="ffmpeggstreamer media stack call diagram slide3" src="https://github.com/intel/cartwheel-gstreamer/assets/7791504/a2a41259-2923-40bb-9e8f-c60d0e4a55b8">
+Figure 1. GStreamer Linux on Intel GPU video acceleration
+<img width="1124" alt="ffmpeggstreamer media stack call diagram slide4" src="https://github.com/intel/cartwheel-gstreamer/assets/7791504/5d206df7-a828-43d5-ab5d-82f13efc4ef4">
+Figure 2. GStreamer Windows on Intel GPU video acceleration
 
 [**Intel® Media SDK for GStreamer**](https://gstreamer.freedesktop.org/data/doc/gstreamer/head/gst-plugins-bad/html/)
 
