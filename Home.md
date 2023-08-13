@@ -27,12 +27,13 @@ This GStreamer plug-in is based on a low-level VAAPI interface. It takes advanta
 **Gstreamer-VA/VAAPI/MSDK reference link**
 * [Gstreamer official website](https://gitlab.freedesktop.org/gstreamer)
 * GStreamer Issue Tracking
-       GStreamer-VAAPI issue are tracking [here](https://gitlab.freedesktop.org/gstreamer/gstreamer-vaapi/issues)
-       GStreamer-MSDK relative Issues are monitored and listed [here](https://gitlab.freedesktop.org/gstreamer/gst-plugins-bad/issues?scope=all&utf8=%E2%9C%93&state=opened&search=msdk)
+GStreamer-VAAPI issue are tracking [here](https://gitlab.freedesktop.org/gstreamer/gstreamer-vaapi/issues)
+GStreamer-MSDK relative Issues are monitored and listed [here](https://gitlab.freedesktop.org/gstreamer/gst-plugins-bad/issues?scope=all&utf8=%E2%9C%93&state=opened&search=msdk)
+
 * [GStreamer official document](https://gstreamer.freedesktop.org/documentation/?gi-language=c)
-       [GStreamer-VAA wiki](https://gstreamer.freedesktop.org/documentation/va/index.html?gi-language=c)
-       [GStreamer-VAAPI wiki](https://gstreamer.freedesktop.org/documentation/vaapi/index.html?gi-language=c)
-       [GStreamer-MSDK wiki](https://gitlab.freedesktop.org/gstreamer/gst-plugins-bad/)
+[GStreamer-VAA wiki](https://gstreamer.freedesktop.org/documentation/va/index.html?gi-language=c)
+[GStreamer-VAAPI wiki](https://gstreamer.freedesktop.org/documentation/vaapi/index.html?gi-language=c)
+[GStreamer-MSDK wiki](https://gitlab.freedesktop.org/gstreamer/gst-plugins-bad/)
 
 **Distributed License**
 LGPLv2.1
