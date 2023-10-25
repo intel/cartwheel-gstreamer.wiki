@@ -1,4 +1,4 @@
-gstreamer-va/msdk modifier playback notice 
+On DG2 platform, gstreamer-va/msdk modifier playback needs pay attention to
 1. Need to start X-server
 
    /usr/bin/Xorg :0 
