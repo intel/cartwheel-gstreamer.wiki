@@ -16,7 +16,7 @@ Figure 2. GStreamer Windows on Intel GPU video acceleration
 Currently found in gst-plugins-bad for GStreamer plug-ins, this resource takes advantage of the Intel® Media SDK to run hardware acceleration for video decode and encode, and post-processing on Intel GPUs.
 
 Intel VPL Repository on GitHub
-* [Intel® oneAPI Video Processing Library (oneVPL)](https://github.com/oneapi-src/oneVPL)
+* [Intel® oneAPI Video Processing Library (LibVPL)](https://github.com/intel/libvpl)
 * [Intel® oneVPL GPU Runtime](https://github.com/oneapi-src/oneVPL-intel-gpu)
 
 Intel Media SDK Repository on GitHub
