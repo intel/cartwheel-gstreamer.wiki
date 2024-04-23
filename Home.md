@@ -28,7 +28,7 @@ Intel Media SDK Repository on GitHub
 This GStreamer plug-in is based on a low-level VAAPI interface. It takes advantage of the industry-standard VAAPI to run hardware acceleration for video decode, encode, and post-processing on GPUs through Libva. [Git Repository](https://gitlab.freedesktop.org/gstreamer/gstreamer-vaapi.git)
 
 **Gstreamer-VA/VAAPI/MSDK reference link**
-1.  [Gstreamer official website](https://gitlab.freedesktop.org/gstreamer)
+1.  [Gstreamer official website](https://gstreamer.freedesktop.org)
 2.  GStreamer Issue Tracking
 * GStreamer-VAAPI issue are tracking [here](https://gitlab.freedesktop.org/gstreamer/gstreamer-vaapi/issues)
 * GStreamer-MSDK relative Issues are monitored and listed [here](https://gitlab.freedesktop.org/gstreamer/gst-plugins-bad/issues?scope=all&utf8=%E2%9C%93&state=opened&search=msdk)
@@ -36,7 +36,7 @@ This GStreamer plug-in is based on a low-level VAAPI interface. It takes advanta
 3. [GStreamer official document](https://gstreamer.freedesktop.org/documentation/?gi-language=c)
 * [GStreamer-VA wiki](https://gstreamer.freedesktop.org/documentation/va/index.html?gi-language=c)
 * [GStreamer-VAAPI wiki](https://gstreamer.freedesktop.org/documentation/vaapi/index.html?gi-language=c)
-* [GStreamer-MSDK wiki](https://gitlab.freedesktop.org/gstreamer/gst-plugins-bad/)
+* [GStreamer-MSDK wiki](https://gstreamer.freedesktop.org/documentation/msdk/index.html?gi-language=c)
 
 **Distributed License**
 
